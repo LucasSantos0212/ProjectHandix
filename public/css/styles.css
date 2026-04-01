@@ -1,0 +1,39 @@
+body{
+    background-color: rgb(68, 119, 212);
+}
+
+.container {
+    margin-top: 50px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0,0,0,.05);
+  }
+  .index-title {
+    margin-bottom: 20px;
+    color: #333;
+  }
+  .edit-icon{
+    width: 20px;
+    cursor: pointer;
+    color: black;
+  }  
+ .trash-icon{
+  cursor: pointer;
+  color: black;
+ }
+ .btn-envia{
+  margin-top: 15px;
+  }
+ .form-group {
+  margin-top: 15px;
+ }
+ .msg{
+  background-color: #D4EDDA;
+  color: #155724;
+  border: 1px solid #C3E6CB;
+  width: 100%;
+  margin-bottom: 0;
+  text-align: center;
+  padding: 10px;
+ }
